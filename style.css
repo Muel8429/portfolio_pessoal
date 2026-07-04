@@ -1,0 +1,96 @@
+:root {
+    --background: #000406;
+    --red: #F32828;
+    --dark-red: #1B0A0B;
+    --gray: #D4D4D4;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-family: sans-serif;
+}
+
+body {
+    background-color: #000406;
+    background-image: radial-gradient(circle at 100% 0%, rgba(243, 40, 40, 0.9) 0%, rgba(120, 10, 10, 0.5) 25%, rgba(0, 0, 0, 0) 55%);
+    background-repeat: no-repeat;
+    height: 100vh;
+}
+
+h1,h2,h3,h4,h5,h6 {
+    font-family: "Host Grotesk";
+}
+
+.container {
+    width: 100%;
+    max-width: 1300px;
+    margin: 0 auto;
+    height: 100%;
+}
+
+header {
+    padding: 16px 0;
+
+    img {
+        width: 150px;
+    }
+}
+
+section {
+
+}
+
+.main {
+    display: flex;
+    gap: 50px;
+    height: 80vh;
+    align-items: center;
+    justify-content: center;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    p {
+        font-size: 21px;
+        color: var(--gray);
+        margin-bottom: 16px;
+    }
+
+    h1 {
+        font-size: 50px;
+        font-weight: 800;
+        color: #ffffff;
+    }
+
+    a {
+        padding: 8px 60px;
+        border: 1px solid var(--red);
+        background-color: var(--dark-red);
+        color: #ffffff;
+        font-size: 16px;
+        cursor: pointer;
+        border-radius: 6px;
+        margin-top: 55px;
+        text-decoration: none;
+        transition: all ease-in 300ms;
+    }
+    
+    a:hover {
+        background-color: var(--red);
+    }
+
+}
+
+.tech {
+    display: flex;
+    gap: 40px;
+    margin-top: 100px;
+}
